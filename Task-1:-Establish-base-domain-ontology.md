@@ -1,0 +1,3 @@
+Our work on this task during the first month of the project focused on two needs. The first was to identify the basic approach to representing scientific knowledge. What can be represented in OWL, and using what principled approach? How should knowledge not easily captured in OWL be represented and how should the two representations be connected?
+
+The second focus was to do a preliminary search for reusable ontologies and start to examine the approach taken by any that appear promising.
