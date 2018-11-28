@@ -1,5 +1,5 @@
 This report is organized around the 5 ANSWER Project Phase 1 tasks.
-* Task 1: Establish base domain ontology
+* [Task 1: Establish base domain ontology](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Task-1:-Establish-base-domain-ontology)
 * Task 2: Extraction from text
 * Task 3: Extraction from code
 * Task 4: Knowledge capture in K-CHAIN
