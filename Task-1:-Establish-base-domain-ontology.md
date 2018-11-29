@@ -12,4 +12,21 @@ Using an equation-based approach, one might capture knowledge around Newtons Sec
 
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/SecondLawEquations.PNG)
 
-One problem that is obvious in looking at the [Newtons Second Law text](https://www.grc.nasa.gov/www/BGH/newton2.html) is the implicit nature of essential context when constructing a formal model. For example, in the three forms of equation for Newtons Second Law and in the accompanying text of the referenced page, the only place that there is an explicit indication that the velocity or the acceleration are of the same physical object which has the mass is in the definition of momentum: “The momentum is defined to be the mass of an object m times its velocity v.” Yet this understanding is essential to the correct understanding and application of Newtons Second Law. The equations above capture this crucial fact explicitly. This the input to each equation is the _PhysicalObject_ and the output is the _PhysicalObject_, with the appropriate property, e.g., _force_, updated.
+One problem that is obvious in looking at the [Newtons Second Law text](https://www.grc.nasa.gov/www/BGH/newton2.html) is the implicit nature of essential context when constructing a formal model. For example, in the three forms of equation for Newtons Second Law and in the accompanying text of the referenced page, the only place that there is an explicit indication that the velocity or the acceleration are of the same physical object which has the mass is in the definition of momentum: “The momentum is defined to be the mass of an object m times its velocity v.” Yet this understanding is essential to the correct understanding and application of Newtons Second Law. The equations above capture this crucial fact explicitly. Thus the input to each equation is the _PhysicalObject_ and the output is the _PhysicalObject_, with the appropriate property, e.g., _force_, updated. The equations are made complex because they explicitly capture that the position, the velocity, the acceleration, etc., are all properties of the physical object, and that all of these quantities have both a value and a unit. 
+
+One could hardly claim that the equations above are easy to read. Another approach is to capture the computational relationships in rules. Retaining the functional expression of derivation, such a representation might look like this.
+
+![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/SecondLawRules.PNG)
+
+This representation seems much easier to read than the equation-based approach. It has the disadvantage that there is redundancy between the rules. A mixed approach would allow common computations to be represented as equations and let the connection of the various quantities to the mass be captured in the rules. Such an approach might look like this.
+
+![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/SecondLawMixed.PNG)
+
+The use of a functional notation for derivatives is not necessary and can is arguably not the best approach because it models the mathematical representation of the relationships of the domain rather than capturing the foundational concepts of the domain directly. Derivation might be modeled declaratively in the manner shown below.
+
+![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/DeclarativeDerivative.PNG)
+
+This representation eliminates the need for an equation-based representation of derivative, but captures all information necessary to create the necessary derivatives in the computational sub-graphs. It is unclear if order of the derivative is necessary. OWL only supports binary relationships, and the model above assumes that _derivativeOf_ and _withRespectTo_ are functional properties in order to give an unambiguous pairing of the property values. It is assumed that we only need to explicitly represent at most one derivative relationship between a concept and some other concept. To allow representation of more, e.g., _Position_ has derivative _Velocity_ and _Position_ has derivative _Acceleration_, a mediating additional concept would need to be added, making the model more complex. Such a model is shown below.
+
+![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/MediatingDerivative.PNG)
+
