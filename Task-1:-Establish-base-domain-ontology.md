@@ -8,4 +8,8 @@ One approach is to use SADL's equation syntax. SADL supports two kinds of functi
 
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/DerivativeEq.PNG)
 
-Continue...
+Using an equation-based approach, one might capture knowledge around Newtons Second Law as follows. Note that _unitResolver_ is defined to be an _External_ that takes an operation and the units of all of the operands inputs and returns the correct unit of the output. Experimentally, the second argument is the property of the first argument that has value _time_ rather than just the concept _Time_. Note that the caret in front of _time_ is necessary because "time" is a reserved word in the language which is being used in this context as an ontology concept.
+
+![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/SecondLawEquations.PNG)
+
+One problem that is obvious in looking at the [Newtons Second Law text](https://www.grc.nasa.gov/www/BGH/newton2.html) is the implicit nature of essential context when constructing a formal model. For example, in the three forms of equation for Newtons Second Law and in the accompanying text of the referenced page, the only place that there is an explicit indication that the velocity or the acceleration are of the same physical object which has the mass is in the definition of momentum: “The momentum is defined to be the mass of an object m times its velocity v.” Yet this understanding is essential to the correct understanding and application of Newtons Second Law. The equations above capture this crucial fact explicitly. This the input to each equation is the _PhysicalObject_ and the output is the _PhysicalObject_, with the appropriate property, e.g., _force_, updated.
