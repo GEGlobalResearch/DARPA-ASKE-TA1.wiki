@@ -2,6 +2,6 @@ Welcome to the DARPA ASKE TA1 ANSWER repository! This repo contains documentatio
 
 Following is an index to various sections of this repository.
 * Code
-** Java Source Code Analyzer
+- Java Source Code Analyzer
 * Reports
-** [Milestone M1, November 30, 2018](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M1-Report)
+- [Milestone M1, November 30, 2018](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M1-Report)
