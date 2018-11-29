@@ -2,7 +2,7 @@ Welcome to the DARPA ASKE TA1 ANSWER repository! This repo contains documentatio
 
 Following is an index to various sections of this repository.
 * Code and Models
-  - Java Source Code Analyzer: an Eclipse project containing the JavaModelExtractor, the SadlModelGenerator, and an Eclipse plug-in enabling import of Java source code files may be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromCode/AnswerJavaAnalyzer)
-  - Ontologies (SADL and/or OWL files) may be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromCode/Ontologies)
+  - [Java Source Code Analyzer](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromCode/AnswerJavaAnalyzer): an Eclipse project containing the JavaModelExtractor, the SadlModelGenerator, and an Eclipse plug-in enabling import of Java source code files may be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromCode/AnswerJavaAnalyzer)
+  - [Ontologies](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromCode/Ontologies) (SADL and/or OWL files) may be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromCode/Ontologies)
 * Reports
   - [Milestone M1, November 30, 2018](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M1-Report)
