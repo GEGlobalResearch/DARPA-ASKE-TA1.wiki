@@ -1,7 +1,7 @@
 ## Introduction
 
+![K-CHAIN construction overview](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.4KnowledgeCapture/KG-KCHAIN.png)
 
-![K-CHAIN construction overview](DARPA-ASKE-TA1/StatusReports/Phase1/Task1.4KnowledgeCapture/KG-KCHAIN.png)
 ## Overview and Examples
 
 
