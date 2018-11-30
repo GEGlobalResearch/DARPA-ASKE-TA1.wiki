@@ -19,7 +19,9 @@ Note that the Step 1 (Translation) and Step 3 (Graph Orchestration) are new capa
 
 1. _Given an extracted exact relationship in semantic model, create a computational instantiation of the relation_
 
-2. _Identify appropriate structure of the TensorFlow representation for an inexact relation_
+2. _Given an extracted inexact relationship in semantic model, create a computational instantiation of the relation_
+
+3. _Identify appropriate structure of the TensorFlow representation for an inexact relation_
     * Bayesian NN structure can be chosen via:  
          * Grid search  
          * Bayesian optimization  
@@ -27,17 +29,17 @@ Note that the Step 1 (Translation) and Step 3 (Graph Orchestration) are new capa
     * GP parameters:  
          * Priors over length-scale and noise parameters  
 
-3. _Given an identified module of unparseable code, using dynamic simulation, create surrogate models to represent the relationship_
+4. _Given an identified module of unparseable code, using dynamic simulation, create surrogate models to represent the relationship_
     * Treat a parseable module as unparseable.
     * Assume range of each input is available
     * Use Bayesian optimization with Gaussian process for surrogate model and exploration acquisition function to efficiently explore the response surface.  
 
-4. _Identifying the range of inputs for unparseable code module_
+5. _Identifying the range of inputs for unparseable code module_
     * From semantics of the input to constrain the feasible values
     * By probing the code to see if it fails outside of some feasible range
     * Assume and expand range if needed in TA2 queries
 
-5. _Given K-CHAIN representation show one step of guided curation_
+6. _Given K-CHAIN representation show one step of guided curation_
     * Feedback from frequent TA2 query
     * Model uncertainty for captured relations
     * Reducible vs irreducible uncertainty to guide further curation needs
