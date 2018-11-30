@@ -22,7 +22,7 @@ This representation seems much easier to read than the equation-based approach. 
 
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/SecondLawMixed.PNG)
 
-The use of a functional notation for derivatives is not necessary and can is arguably not the best approach because it models the mathematical representation of the relationships of the domain rather than capturing the foundational concepts of the domain directly. Derivation might be modeled declaratively in the manner shown below.
+The use of a functional notation for derivatives is not necessary and is arguably not the best approach because it models the mathematical representation of the relationships of the domain rather than capturing the foundational concepts of the domain directly. Derivation might be modeled declaratively in the manner shown below.
 
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.1Ontology/DeclarativeDerivative.PNG)
 
