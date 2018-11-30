@@ -15,7 +15,7 @@ Note that the Step 1 (Translation) and Step 3 (Graph Orchestration) are new capa
 ## Overview and Examples
 
 
-## Challenges and Plan
+## Key Challenges, Demonstrable Capabilities, and Plan
 
 1. _Given an extracted exact relationship in semantic model, create a computational instantiation of the relation_
 
