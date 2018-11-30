@@ -16,18 +16,24 @@ Note that the Step 1 (Translation) and Step 3 (Graph Orchestration) are new capa
 
 1. _Given an extracted exact relationship in semantic model, create a computational instantiation of the relation_
 
+    See example 1 and 3
+
 2. _Given an extracted inexact relationship in semantic model, create a computational instantiation of the relation_
+
+    See example 4
 
 3. _Adding derivatives and Jacobians to K-CHAIN_
 
-4. _Identify appropriate structure of the TensorFlow representation for an inexact relation_
-    * Bayesian NN structure can be chosen via:  
-         * Grid search  
-         * Bayesian optimization  
-         * Reinforcement learning to obtain network structure  
-    * GP parameters:  
-         * Priors over length-scale and noise parameters  
+    See example 2, 3, and 4
 
+4. _Identify appropriate structure of the TensorFlow representation for an inexact relation_
+     
+    In the above examples, the network structure used to capture an inexact or incomplete knowledge was hard-coded. However, we need to identify the appropriate model structure to capture the (potentially complex) relationship between input and output. We will explore the following approaches in this project for learning the model structure:  
+    
+     * Grid search  
+     * Bayesian optimization over hyper-parameters including structure  
+     * Reinforcement learning to obtain optimal network structure in a given environment (i.e. data set during inference)  
+ 
 5. _Given an identified module of unparseable code, using dynamic simulation, create surrogate models to represent the relationship_
     * Treat a parseable module as unparseable.
     * Assume range of each input is available
