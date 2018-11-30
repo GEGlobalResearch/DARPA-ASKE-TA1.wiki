@@ -12,10 +12,7 @@ The list of high-level steps in K-CHAIN model construction are:
 
 Note that the Step 1 (Translation) and Step 3 (Graph Orchestration) are new capability that will be created by the team and we will leverage existing open-source capability from Python and TensorFlow to enable the end-to-end functionality.
 
-## Overview and Examples
-
-
-## Key Challenges, Demonstrable Capabilities, and Plan
+## Key Challenges, Demonstrable Capabilities, Current Status, and Execution Plan
 
 1. _Given an extracted exact relationship in semantic model, create a computational instantiation of the relation_
 
