@@ -5,7 +5,12 @@ In this work, K-CHAIN stands for Knowledge-Consistent Hybrid Artificial Intellig
 The proposed approach to create the K-CHAIN computational model from semantic models is shown in the following figure:
 ![K-CHAIN construction overview](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/Task1.4KnowledgeCapture/KG-KCHAIN.png)
 
+The list of high-level steps in K-CHAIN model construction are:
+1. Translation: Translate (structured) semantic model from SADL to (structured) Python TensorFlow code for the computational graph
+2. Graph creation: Execute the code and use inherent TensorFlow capability to create and then save a language-neutral Graph model
+3. Graph Orchestration: Use the Graph model in TensorFlow session to demonstrate code execution using internal TensorFlow compiler
 
+Note that the Step 1 (Translation) and Step 3 (Graph Orchestration) are new capability that will be created by the team and we will leverage existing open-source capability from Python and TensorFlow to enable the end-to-end functionality.
 
 ## Overview and Examples
 
