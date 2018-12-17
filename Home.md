@@ -7,4 +7,4 @@ Below is an index to various sections of this repository.
 * Reports
   - [Milestone M1, November 30, 2018](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M1-Report)
 * Documentation
-  - ![TA1 Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/CurationManager.owlCurationManagerdr.svg)
+  - [TA1 Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/CurationManager.owlCurationManagerdr.svg)
