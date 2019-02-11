@@ -9,3 +9,4 @@ Below is an index to various sections of this repository.
   - [Milestone M3, February 1, 2019](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/DARPA-ASKE-ANSWER-M3-Report.pdf)
 * Documentation
   - [TA1 Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/CurationManager.owlCurationManagerdr.svg)
+  - [Creating an Eclipse Dialog IDE Development Environment]()
