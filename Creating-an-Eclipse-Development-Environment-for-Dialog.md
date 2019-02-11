@@ -1,0 +1,1 @@
+This document provides step-by-step instructions for creating an Eclipse Plug-in Development Environment for the Dialog grammar and IDE.
