@@ -1,4 +1,5 @@
-This document provides step-by-step instructions for creating an Eclipse Plug-in Development Environment for the Dialog grammar and IDE.
+This document provides step-by-step instructions for creating an Eclipse Plug-in Development Environment for the Dialog grammar and IDE. Below are described setup steps, followed by two different ways of installing Eclipse, followed by steps to be taken after installing Eclipse, regardless of which method of installation was followed.
+## Setup steps
 1. Create a folder in the local file system under which the source code and Eclipse workspace will be located. (For example, on MS Windows this might be "c:\darpa-aske\dialog".) This folder will be referred to as DEV-HOME.
 2. Create a folder under DEV-HOME named "git". 
 3. Clone the SADL github repository under DEV-HOME/git.
@@ -14,7 +15,19 @@ This document provides step-by-step instructions for creating an Eclipse Plug-in
   - Copy the URL for cloning by clicking on the button "Clone or download"
   - In the Git Bash client, type "git clone " and then paste in the URL copied in the previous step
 5. Download and install (if not already present) the Java 8 JDK (see [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
-6. Download and install "Eclipse IDE for Java and DSL Developers" (see [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/)). Any version should work, including the latest.
+6. Install Eclipse by one of the methods below
+## Method 1: Install Eclipse by Direct Download
+A. Download and install "Eclipse IDE for Java and DSL Developers" (see [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/)). Any version should work, including the latest.
+B. Configure proxies if behind a firewall (Preferences -> General -> Network Connections)
+## Method 2: Using the Eclipse Installer
+A. Download the Eclipse Installer
+B. Run the Eclipse Installer
+C. Change to Advanced Mode
+D. Configure proxies if behind a firewall (mouse over icons on lower left corner until the one for Network Proxies settings is found)
+E. Select Eclipse DSL Tools as the Platform
+F. Select 2019-12 or later as the version
+G. Finish
+## Configure Eclipse
 7. Start Eclipse and configure as follows:
   - Make the Java 8 JDK the default JRE (Window -> Preferences -> Java -> Installed JREs -> Add, then browse to the folder where the Java 8 JDK is installed, select. Once added, check to make default.)
   - Switch workspace to DEV-HOME/ws (File -> Switch Workspace -> Other..., then Browse to and create folder "ws".
