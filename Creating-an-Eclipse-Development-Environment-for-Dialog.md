@@ -16,17 +16,22 @@ This document provides step-by-step instructions for creating an Eclipse Plug-in
   - In the Git Bash client, type "git clone " and then paste in the URL copied in the previous step
 5. Download and install (if not already present) the Java 8 JDK (see [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
 6. Install Eclipse by one of the methods below
+
+***
+
 ## Method 1: Install Eclipse by Direct Download
-A. Download and install "Eclipse IDE for Java and DSL Developers" (see [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/)). Any version should work, including the latest.
-B. Configure proxies if behind a firewall (Preferences -> General -> Network Connections)
+1. Download and install "Eclipse IDE for Java and DSL Developers" (see [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/)). Any version should work, including the latest.
+2. Configure proxies if behind a firewall (Preferences -> General -> Network Connections)
 ## Method 2: Using the Eclipse Installer
-A. Download the Eclipse Installer
-B. Run the Eclipse Installer
-C. Change to Advanced Mode
-D. Configure proxies if behind a firewall (mouse over icons on lower left corner until the one for Network Proxies settings is found)
-E. Select Eclipse DSL Tools as the Platform
-F. Select 2019-12 or later as the version
-G. Finish
+1. Download the Eclipse Installer
+2. <p>C. Change to Advanced Mode
+3. Configure proxies if behind a firewall (mouse over icons on lower left corner until the one for Network Proxies settings is found)
+4. Select Eclipse DSL Tools as the Platform
+5. Select 2019-12 or later as the version
+6. Finish
+
+***
+
 ## Configure Eclipse
 7. Start Eclipse and configure as follows:
   - Make the Java 8 JDK the default JRE (Window -> Preferences -> Java -> Installed JREs -> Add, then browse to the folder where the Java 8 JDK is installed, select. Once added, check to make default.)
