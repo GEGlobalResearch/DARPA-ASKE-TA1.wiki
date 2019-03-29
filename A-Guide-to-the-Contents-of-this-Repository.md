@@ -1,5 +1,9 @@
 This repository contains code, models, data, and documentation related to ANSWER, the GE effort in support of DARPA ASKE TA1. It includes the following.
 # Code
+Code may be found in the following locations.
+1. The source code for the Eclipse plugins implementing the Dialog grammar and IDE as extensions to SADL are found in and under [com.ge.research.sadl.darpa.aske.dialog.parent](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/com.ge.research.sadl.darpa.aske.dialog.parent). This is an Eclipse and a Maven parent project with a number of plugin projects underneath it. It can be built using Maven (mvn clean install) to build jars, run tests, and create an Eclipse update site for Dialog.
+2. The source code for the K-CHAIN computation graph is found in and under [kchain](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/kchain)
+3. The source code for text extraction is found in and under [ModelsFromText](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/ModelsFromText)
 
 # Models
 Ontologies developed and/or used in ANSWER are found in [Ontology](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/Ontology). These models are best seen in the SADL IDE on the AWS demonstation environment. They include:
