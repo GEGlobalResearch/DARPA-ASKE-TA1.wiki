@@ -8,7 +8,7 @@ The following scripted demonstrations are available and alternative inputs can b
 4. Integrated demonstration of extraction of equations from code in the context of the ANSWER knowledge Extraction platform.  
 5. Exploration of semantic models of the basic scientific concepts, of the hypersonics domain, and of the code from which extraction occurs.
 
-##Documentation
+## Documentation
 In addition, the following documentation is provided.
 1. Overall architecture and components of the ANSWER Knowledge Extraction platform.
 2. Using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two.
