@@ -1,7 +1,7 @@
 The M5 report is focused on demonstration of the capabilities extensively described in the [M3 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/DARPA-ASKE-ANSWER-M3-Report.pdf) and on a few selective concepts that are new in M5. Our work continues to use the [NASA's Guide to Hypersonics Web site](https://www.grc.nasa.gov/www/BGH/index.html) as the source of code and text on which to do extraction.
 
 ## Demonstrations
-The following scripted demonstrations are available and alternative inputs can be substituted as desired.
+The following scripted demonstrations are available and alternative inputs can be substituted as desired. Common instructions for accessing the demonstration environment in the Amazon Cloud are here.
 1. Standalone demonstration of extraction of scientific concepts and equations from text.
 2. Standalone demonstration of building and evaluation physics-based and data-driven models in the K-CHAIN computational graph
 3. Integrated demonstration of extraction of concepts and equations from text in the context of the ANSWER Knowledge Extraction platform. 
