@@ -1,4 +1,4 @@
-This document provides step-by-step instructions for creating an Eclipse Plug-in Development Environment for the Dialog grammar and IDE. Below are described setup steps, followed by two different ways of installing Eclipse, followed by steps to be taken after installing Eclipse, regardless of which method of installation was followed.
+This document provides step-by-step instructions for creating an Eclipse Plug-in Development Environment for the Dialog grammar and IDE. Below are described setup steps, followed by two different ways of installing Eclipse, followed by steps to be taken after installing Eclipse, regardless of which method of installation was followed. Note that the M5 Demonstration Environment includes a complete plugin development environment for SADL and Dialog. These instructions are for setting up a development environment on a local machine.
 ## Setup steps
 1. Create a folder in the local file system under which the source code and Eclipse workspace will be located. (For example, on MS Windows this might be "c:\darpa-aske\dialog".) This folder will be referred to as DEV-HOME.
 2. Create a folder under DEV-HOME named "git". 
