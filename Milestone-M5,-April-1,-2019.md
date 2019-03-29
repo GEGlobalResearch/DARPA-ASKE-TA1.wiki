@@ -9,7 +9,7 @@ The following scripted demonstrations are available and alternative inputs can b
 5. Exploration of semantic models of the basic scientific concepts, of the hypersonics domain, and of the code from which extraction occurs.
 
 ## Documentation
-In addition, the following documentation is provided.
+In addition to the exhaustive documentation contained in the [M3 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M3,-February-1,-2019), the following documentation is provided.
 1. Overall architecture and components of the ANSWER Knowledge Extraction platform.
 2. Using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two.
 3. K-CHAIN notes.
