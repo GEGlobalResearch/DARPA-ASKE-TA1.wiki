@@ -13,7 +13,7 @@ In addition to the exhaustive documentation contained in the [M3 Report](https:/
 2. Extraction of scientific knowledge from code.
 3. Text extraction documentation.
 4. [K-CHAIN documentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/kchain/doc/build/latex/K-CHAIN.pdf).
-5. Ontological challenge: using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two.
+5. [Ontological challenge: using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/Ontology/UsingGraphPatternToAugmentIntegrationOfModelsIntoSemanticFrameworkV2.pdf).
 
 ## Next Steps
 The ANSWER Knowledge Extraction platform is a proof-of-concept. With respect to ideal vision of the DARPA ASKE program, the current solution is incomplete in a number of ways. Important next steps to move towards the vision include the following:
