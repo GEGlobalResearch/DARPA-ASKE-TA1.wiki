@@ -9,7 +9,7 @@ The following scripted demonstrations are available and alternative inputs can b
 
 ## Documentation
 In addition to the exhaustive documentation contained in the [M3 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M3,-February-1,-2019), the following documentation is provided.
-1. Overall architecture and components of the ANSWER Knowledge Extraction platform.
+1. [Overall architecture and components of the ANSWER Knowledge Extraction platform](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/ANSWER-System-Architecture).
 2. Extraction of scientific knowledge from code.
 3. Text extraction documentation.
 4. [K-CHAIN documentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/kchain/doc/build/latex/K-CHAIN.pdf).
