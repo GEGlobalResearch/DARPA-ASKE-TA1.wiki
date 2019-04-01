@@ -2,7 +2,7 @@ The M5 report is focused on demonstration of the capabilities extensively descri
 
 ## Demonstrations
 The following scripted demonstrations are available and alternative inputs can be substituted as desired. Common instructions for accessing the demonstration environment in the Amazon Cloud are [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Accessing-the-GE-ASKE-Demonstration-Environment-on-AWS).
-1. Standalone demonstration of extraction of scientific concepts and equations from text.
+1. [Standalone demonstration of extraction of scientific concepts and equations from text.](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-from-text-Demo-Instructions)
 2. Standalone demonstration of building and evaluation physics-based and data-driven models in the K-CHAIN computational graph (details provided [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Demonstration-of-K%E2%80%90CHAIN))
 3. Integrated demonstration of extraction of concepts and equations from text in the context of the ANSWER Knowledge Extraction platform. 
 4. Integrated demonstration of extraction of equations from code in the context of the ANSWER knowledge Extraction platform.  
