@@ -13,7 +13,7 @@ In addition to the exhaustive documentation contained in the [M3 Report](https:/
 1. Overall architecture and components of the ANSWER Knowledge Extraction platform.
 2. Extraction of scientific knowledge from code.
 3. Text extraction documentation.
-4. K-CHAIN documentation.
+4. [K-CHAIN documentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/kchain/doc/build/latex/K-CHAIN.pdf).
 5. Ontological challenge: using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two.
 
 ## Next Steps
