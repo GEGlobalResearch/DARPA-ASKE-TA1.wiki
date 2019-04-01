@@ -17,10 +17,8 @@ A Jupyter Notebook provides an interactive demonstration of the different functi
 1. Please use the link ([K-CHAIN Demo Notebook](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/Notebooks/Demo%20for%20KCHAIN%20Services.ipynb)) to see the static version of the jupyter notebook on GitHub.
 
 2. If you have AWS instance access (details given [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Accessing-the-GE-ASKE-Demonstration-Environment-on-AWS)), then follow these instructions:
-    -  Once on the AWS instance, in the terminal change directory to "/home/ubuntu/DARPA-ASKE/git/DARPA-ASKE-TA1/Notebooks/" with command: 
-'''
-cd DARPA-ASKE/git/DARPA-ASKE-TA1/Notebooks/
-'''
+    -  Once on the AWS instance, in the terminal change directory to "/home/ubuntu/DARPA-ASKE/git/DARPA-ASKE-TA1/Notebooks/" with command: `cd DARPA-ASKE/git/DARPA-ASKE-TA1/Notebooks/`
+
     -  
  
 
