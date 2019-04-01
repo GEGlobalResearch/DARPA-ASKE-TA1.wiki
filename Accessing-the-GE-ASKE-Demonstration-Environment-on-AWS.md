@@ -27,3 +27,7 @@
 7. Install the feature
 8. Run Eclipse and set the workspace to this repository, Ontology folder
 9. In Eclipse, go to File -> Import... -> General -> Existing Projects into Workspace, Select root directory, Browse to the Ontology folder (which was set as workspace), and select M5 to import.
+10. If not already available, download Anaconda for Python 3.6 (Development work has used Python 3.6.7)
+11. Install or verify that these packages are present: tensorflow 1.13 (for modeling and inference), numpy (for computation), pandas (for data handling), matplotlib (for some debug plots), os (for file I/O), json (for serialization and data representation), importlib (for importing and reloading modules), connexion (for REST service setup), and requests (for interacting with REST service). Install dependencies of these packages as well.
+
+K-CHAIN Demonstrations are available at _Notebooks/Demo for KCHAIN Services.ipynb_.
