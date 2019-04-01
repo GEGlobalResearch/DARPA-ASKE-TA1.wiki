@@ -1,4 +1,4 @@
-A Jupyter Notebook located at [link] demonstrates the different functionality and capabilities of the Knowledge-consistent hybrid AI networks (K-CHAIN). Specifically, the demonstration will cover the following aspects:
+A Jupyter Notebook provides an interactive demonstration of the different functionality and capabilities of the Knowledge-consistent hybrid AI networks (K-CHAIN). Specifically, the demonstration will cover the following aspects:
 
 -  Setup of K-CHAIN
 -  Building models:
@@ -12,4 +12,7 @@ A Jupyter Notebook located at [link] demonstrates the different functionality an
     -  with ability to use default values from model build and inform user about all default values used in the computation 
     -  with ability to inform user that key variables are missing to conduct inference
 
-Please use the link ([link]) to see and use the interactive demonstration.
+Launching demonstration:
+Option 1 - Please use the link ([K-CHAIN Demo Notebook](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/Notebooks/Demo%20for%20KCHAIN%20Services.ipynb)) to see the static version of the jupyter notebook on GitHub.
+Option 2 - If you have AWS instance access, then 
+Option 3 - Once you clone or download the repository from _Notebooks_ folder open _Demo for KCHAIN Services.ipynb_ in a jupyter notebook (some relevant imports, such as tensorflow and connexion, will be needed). 
