@@ -1,1 +1,1 @@
-adsf
+Parts of the ANSWER Knowledge Extraction system are built as an extension to SADL, which provides a structured-English language and integrated development environment for OWL models enhanced with rules, tests, queries, and other model lifecycle support features. 
