@@ -2,6 +2,7 @@
 1.	Download and install the X2Go client for your target machine from [https://wiki.x2go.org/doku.php](https://wiki.x2go.org/doku.php)
 2.	Create a new session with host **50.17.172.89**, Login **darpauser**, and Session type set to **XFCE**
 3.	In the resulting session box click the name or “New session” if you kept the default session name.
+
 ![X2Go New Session](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go1.png)
 4.	In dialog box that appears ![X2Go Login Window](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go2.png)  enter the password (provided separately by email to PM)
 5.	Choose the default configuration if asked
