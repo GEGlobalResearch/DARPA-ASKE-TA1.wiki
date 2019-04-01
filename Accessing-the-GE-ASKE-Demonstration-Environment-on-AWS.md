@@ -5,8 +5,13 @@
 
 ![X2Go New Session](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go1.png)
 
-4.	In dialog box that appears ![X2Go Login Window](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go2.png)  enter the password (provided separately by email to PM)
+4.	In dialog box that appears enter the password (provided separately by email to PM)
+
+![X2Go Login Window](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go2.png) 
+
 5.	Choose the default configuration if asked
 6.	Start the REST services needed by running ??. Note that the services are all on localhost with the following ports: the K-CHAIN services on port 12345, the Text-to-Triples services on port 4200, the Java-to-Python services on port 19092, and the Text-to-Python services on port 5002.
 7.	Run the various demonstrations as described in the [detailed scripts](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M5,-April-1,-2019#demonstrations)
-8.	To close the connection and end the session, click on the shutdown icon in the lower right of X2Go client window (not the session window)  ![X2Go Shutdown](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go3.png)	
+8.	To close the connection and end the session, click on the shutdown icon in the lower right of X2Go client window (not the session window)  
+
+![X2Go Shutdown](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/X2Go3.png)	
