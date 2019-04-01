@@ -1,6 +1,6 @@
 _Demo Instructions_
 
-1. Log in the Amazon instance.
+1. Log in to the Amazon instance.
 
 1. Navigate to __________ and open `index.html` in a Firefox browser.
 
