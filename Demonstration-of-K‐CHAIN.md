@@ -21,4 +21,8 @@ A Jupyter Notebook provides an interactive demonstration of the different functi
     -  Launch Jupyter Notebook from that folder with command `jupyter notebook`.
     -  Open the Notebook 'Demo for KCHAIN Services.ipynb' and then Enjoy!
  
-3. Once you clone or download the repository from _Notebooks_ folder open _Demo for KCHAIN Services.ipynb_ in a jupyter notebook (relevant imports of tensorflow, requests, and connexion will be needed). 
+3. To setup this demo on local machine follows these instructions:
+    -  Clone this repository 
+    -  Download Anaconda for Python 3.6 (Development work has used Python 3.6.7)
+    -  Install or verify that these packages are present: tensorflow 1.13 (for modeling and inference), numpy (for computation), pandas (for data handling), matplotlib (for some debug plots), os (for file I/O), json (for serialization and data representation), importlib (for importing and reloading modules), connexion (for REST service setup), and requests (for interacting with REST service). Install dependencies of these packages as well.
+    -  From _Notebooks_ folder, open _Demo for KCHAIN Services.ipynb_ in a jupyter notebook
