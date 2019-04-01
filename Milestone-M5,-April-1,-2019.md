@@ -17,8 +17,7 @@ In addition to the exhaustive documentation contained in the [M3 Report](https:/
 5. Ontological challenge: using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two.
 
 ## Next Steps
-The ANSWER Knowledge Extraction platform is a proof-of-concept which, due to time and resource limitations, is incomplete in a number of ways. Important next steps include the following.
-1. It is not feasible, at least on the selected set of Java files, to determine the semantic types and relationships of inputs to a scientific model. While we have designed a mechanism to capture this information and interact with the user to show it and to receive user corrections, we have not completed integration of text extraction, code extraction, and mixed-initiative interactions necessary for a smooth development of a complete semantic representation of a model's inputs and constraints/assumptions.
+The ANSWER Knowledge Extraction platform is a proof-of-concept. With respect to ideal vision of the DARPA ASKE program, the current solution is incomplete in a number of ways. Important next steps to move towards the vision include the following:
+1. We have designed a mechanism to capture the information of semantic types and relationships of inputs to a scientific model and interact with the user to show it and to receive user corrections. However, we have not completed integration of text extraction, code extraction, and mixed-initiative interactions necessary for a smooth development of a complete semantic representation of a model's inputs and constraints/assumptions.
 2. More reasoning over extracted code models is needed.
-3. Integration of the external sources, e.g., DbPedia, with the locally extracted information is not complete. The concept of locality in extraction from text has been identified and validated to some extent but not implemented.
-4. Other?
+3. Integration of the external sources, e.g., DBPedia, Wikidata, etc., with the locally extracted information is not complete. The concept of locality in extraction from text has been identified and validated to some extent but not completely implemented.
