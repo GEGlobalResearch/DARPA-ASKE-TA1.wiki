@@ -12,7 +12,7 @@ A Jupyter Notebook provides an interactive demonstration of the different functi
     -  with ability to use default values from model build and inform user about all default values used in the computation 
     -  with ability to inform user that key variables are missing to conduct inference
 
-Launching demonstration:
+**Launching demonstration:**
 
 Option 1. - Please use the link ([K-CHAIN Demo Notebook](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/Notebooks/Demo%20for%20KCHAIN%20Services.ipynb)) to see the static version of the jupyter notebook on GitHub.
 
