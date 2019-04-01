@@ -1,8 +1,10 @@
-1. Log in the AWS instance.
+1. Log in the Amazon instance.
 
 1. Navigate to __________ and open `index.html` in a browser.
 
 1. The user can either enter text in the text-area box and click _Process Text in Box_ button or click on a button associated with one of the pre-populated example pages (e.g. _Speed of Sound_).
+
+1. Text can also be copied from text files under _________.
 
 1. Javascript client code sends the example page id or the entered text to the [_text2triples_ service](http://localhost:4200/darpa/aske/ui/) (link accessible in the AWS instance only). The backend service identifies scientific concepts and equations, links them to appropriate concepts in Wikidata, generates appropriate triples and returns the results to the client.
 
