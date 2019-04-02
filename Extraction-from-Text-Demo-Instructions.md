@@ -15,7 +15,9 @@ _Demo Instructions_
 
 1. The client generates a simplified visual representation from the triples associated with the extracted equation. It also highlights all the extracted concepts and equations. Note, currently, a visualization is generated only for the extracted equations.
 
+1. An explanation of the generated visualization is provided [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Text#understanding-the-equation-visualizations). If you click the "Speed of Sound" button after running the sample text through the demo, you can read about how the two equations are visually compared at the string and semantic level [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Text#model-comparisons).  
 
+***
 
 _Troubleshooting_
 
