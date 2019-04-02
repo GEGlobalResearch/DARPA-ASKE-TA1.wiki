@@ -31,3 +31,16 @@
 11. Install or verify that these packages are present: tensorflow 1.13 (for modeling and inference), numpy (for computation), pandas (for data handling), matplotlib (for some debug plots), os (for file I/O), json (for serialization and data representation), importlib (for importing and reloading modules), connexion (for REST service setup), and requests (for interacting with REST service). Install dependencies of these packages as well.
 
 K-CHAIN Demonstrations are available at _Notebooks/Demo for KCHAIN Services.ipynb_.
+
+**Instructions for setting up Text Extraction services and demo locally:**
+1. Install Anaconda.
+1. Install [Virtuoso](http://vos.openlinksw.com/owiki/wiki/VOS) and import Speed of Sound triples located at `DARPA-ASKE-TA1/ModelsFromText/models-from-text-sadl-model/triples/triples_speed_of_sound.nt`.
+1. Install Elasticsearch.
+1. Create a new conda environment `conda env create -f path/to/environment.yml`
+1. The environment file is located under `DARPA-ASKE-TA1/ModelsFromText/conda-env/aske-ta1-text-env.yml`.
+1. Copy the resources folder from the AWS instance located at `/home/ubuntu/DARPA-ASKE/git/DARPA-ASKE-TA1/ModelsFromText/resources/`. The resources folder contains trained sequence tagging models which cannot be included in the git repo due size restrictions.
+1. Activate the conda environment. `source activate aske-ta1` on linux or `conda activate aske-ta1` on windows.
+1. To start the text2python service, navigate to `DARPA-ASKE-TA1/ModelsFromText/text-to-python-service/` and `run python app.py`.
+1. To start the text2triples service, navigate to `DARPA-ASKE-TA1/ModelsFromText/text-to-triples-services/` and `run python app.py`.
+
+
