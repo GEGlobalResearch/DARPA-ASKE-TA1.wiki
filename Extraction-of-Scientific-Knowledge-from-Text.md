@@ -24,7 +24,7 @@ Consider the following sentence from the Speed of Sound webpage on NASA's hypers
 > a^2 = R * T * gamma
 > Notice that the temperature must be specified on an absolute scale (Kelvin or Rankine).
 
-Scientific concepts extracted by the sequence tagging model - speed of sound and temperature are followed by tokens a^2 and T. These tokens appear in the equation that follows the sentence, thus allowing the rule to infer that a^2 is speed of sound and T is temperature. The mapping between variables and concepts provides the necessary context for the equation. This context is not only useful in interpreting the equation, but is also useful in augmenting additional knowledge to the scientific model extracted from code. As demonstrated in **locality search**, the code model can use this information to inquire and get additional context about variables that appear in code, with little or no information. 
+Scientific concepts extracted by the sequence tagging model - speed of sound and temperature are followed by tokens a^2 and T. These tokens appear in the equation that follows the sentence, thus allowing the rule to infer that a^2 is speed of sound and T is temperature. The mapping between variables and concepts provides the necessary context for the equation. This context is not only useful in interpreting the equation, but is also useful in augmenting additional knowledge to the scientific model extracted from code. As demonstrated in **[locality search](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Text/_edit#locality-search)**, the code model can use this information to inquire and get additional context about variables that appear in code, with little or no information. 
 
 ### Wikidata Alignment
 The text2triples module aligns the extracted scientific concepts with existing entities in Wikidata, thus providing additional context to the extracted knowledge. Wikidata currently consists of about [55,705,228 items](https://www.wikidata.org/wiki/Wikidata:Statistics). Since our current focus is in the scientific domain, we narrow our initial search space by considering only those entities (or items) that are a subclass of or instance of the Wikidata [Physical Quantity](https://www.wikidata.org/wiki/Q107715). The following SPARQL query was used to generate our search space.  
@@ -47,6 +47,17 @@ Current incorrect links are a result of either due to the absence of the entity 
 ### Generating Triples
 
 ### Locality Search
+Certain information is valid only in the correct context. This is especially true in the context of scientific knowledge represented in code and text. The variable _T_ might mean temperature in one context whereas it could represent Torque in a completely different context. Hence the knowledge extracted from text is represented in it's own contextual sub-graph instead of merging it in one global graph. For instance, all knowledge extracted from the Speed of Sound webpage is stored under a _local graph_ `http://kdl.ge.com/darpa/aske/speedofsound`. This allows the Speed of Sound code model to make contextual queries against this graph. Example of such queries include information about certain variables that may appear in code with little or no context.
+
+The equationVariableContext under the text2triples service provides this functionality. As shown below, the code model can query for a variable context by providing the local sub-graph URI and the variable string it wishes to learn more about.
+
+![Equation Variable Context Request](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/equationVariableContextRequest.PNG)
+
+The equationVariableContext service provides context in the form of all matching variables and whenever possible, their associated concepts with Wikidata alignment and the equations in which the variables appear.
+
+![Equation Variable Context Response](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/equationVariableContextResponse.PNG)
+
+Unfortunately due to version issues between the Virtuoso triple store on the AWS instance and GE infrastructure, results on the demo instance are partial and do not include equationString as part of the response.
 
 ### Viz on the demo page
 
