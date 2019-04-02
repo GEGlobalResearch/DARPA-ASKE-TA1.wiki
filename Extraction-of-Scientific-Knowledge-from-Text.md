@@ -46,5 +46,10 @@ Current incorrect links are a result of either due to the absence of the entity 
 
 ### Generating Triples
 
+### Locality Search
+
+### Viz on the demo page
+
+
 ### Next Steps
 Relationship extraction.
