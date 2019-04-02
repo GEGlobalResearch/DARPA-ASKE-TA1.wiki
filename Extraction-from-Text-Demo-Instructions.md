@@ -2,7 +2,7 @@
 ***
 _Useful Links_  
   
-A technical overview of the approach behind the functionalities in demo can be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Text). An understanding of the code/services powering the demo can be found here.
+A technical overview of the approach behind the functionalities in demo can be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Text). An understanding of the code/services powering the demo can be found [here](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Text-to-Triples-Service).
 
 ***
 
