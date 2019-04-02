@@ -38,7 +38,7 @@ FILTER (lang(?label) = 'en') .
 }` 
 ***
 
-We loaded Wikidata URIs (e.g. https://www.wikidata.org/entity/Q11423) along with their respective English labels (e.g. mass) for all entities under Physical Quantity in [Elasticsearch](https://www.elastic.co/). Elasticsearch is a fast text search engine built on top of Lucene and provides REST APIs to execute search queries. 
+We loaded Wikidata URIs (e.g. https://www.wikidata.org/entity/Q11423) along with their respective English labels (e.g. mass) for all entities under Physical Quantity in [Elasticsearch](https://www.elastic.co/). Elasticsearch is a fast text search engine built on top of Lucene and provides REST APIs to execute search queries. Entity disambiguation in the narrower scientific domain is less of a challenge, thus allowing us to directly leverage Elasticsearch's text matching algorithms over more robust and complicated named entity disambiguation and linking approaches. Elasticsearch's [match query](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-match-query.html#query-dsl-match-query) provides promising initial results for a Phase 1 demonstration.  
 
 ### Generating Triples
 
