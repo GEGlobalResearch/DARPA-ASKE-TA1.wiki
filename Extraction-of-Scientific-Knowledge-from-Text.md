@@ -86,10 +86,9 @@ Unfortunately due to version issues between the Virtuoso triple store on the AWS
 The text extraction demo webpage generates a simplified visualization from the triples generated for the extracted equation. The following figure shows the visualization generated from the sample text provided in the text extraction demo instructions.
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/EquationViz1.PNG)
 
-The blue square node represents the equation instance. It is connected to all its arguments via the **`hasArgument`** edge. The return variable (_a^2_) is connected to the equation via the **`hasReturnVar`** edge, whereas the **`expression`** edge provides the actual expression. Wherever possible, the arguments and variables are linked to their Wikidata entities via the _`hasType`_ edge. (Qxxxxx represents the id for a Wikidata entity and can be used to lookup the entity on Wikidata).
+The blue square node represents the equation instance. It is connected to all its arguments via the **`hasArgument`** edge. The return variable (_a^2_) is connected to the equation via the **`hasReturnVar`** edge, whereas the **`expression`** edge provides the actual expression. Wherever possible, the arguments and variables are linked to their Wikidata entities via the **`hasType`** edge. (_Qxxxxx represents the id for a Wikidata entity and can be used to lookup the entity on Wikidata_).
 
-
-https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/EquationViz2.PNG
+![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/EquationViz2.PNG)
 
 
 ### Next Steps
