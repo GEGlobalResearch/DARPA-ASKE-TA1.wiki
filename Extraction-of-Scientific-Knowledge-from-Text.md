@@ -17,7 +17,14 @@ such as assigning a grammatical tag to each word (part of speech tagging), group
 phrases (chunking) and assigning an entity type to a group of words (named entity recognition). The details of the training and development of a custom sequence tagging model for concept and equation extraction can be found in section 3.4 of the [Milestone M3 report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/DARPA-ASKE-ANSWER-M3-Report.pdf).
 
 ### Extracting context associated with the equation
-The text2triples module extracts the equation context in the form of equation arguments, return variable and mapping the arguments and variables to existing concepts in text and external sources such as Wikidata. The current implementation includes heuristic rules to associate equation arguments (_T_) and variables (_a^2_) with concepts (_temperature_, _speed of sound_). 
+The text2triples module extracts the equation context in the form of equation arguments and return variables. It also maps the arguments and variables to existing concepts in text and external sources such as Wikidata. The current implementation includes heuristic rules to associate equation arguments (_T_) and variables (_a^2_) with concepts (_temperature_, _speed of sound_). Heuristics includes rules such as the token that appears right after a scientific concept in the neighborhood of a equation (+/- _k_ lines around the equation) is likely to represent the concept in a equation. This can be confirmed by the token's presence in the equation.
+
+Consider the following sentence from the Speed of Sound webpage on NASA's hypersonic index: 
+> An analysis based on conservation of mass and momentum shows that the square of the `speed of sound` a^2 is equal to the the gas constant R times the `temperature` T times the ratio of specific heats gamma
+> a^2 = R * T * gamma
+> Notice that the temperature must be specified on an absolute scale (Kelvin or Rankine).
+
+Scientific concepts extracted by the sequence tagging model - speed of sound and temperature are followed by tokens a^2 and T. These tokens appear in the equation that follows the sentence, thus allowing the rule to infer that a^2 is speed of sound and T is temperature. The mapping between variables and concepts provides the necessary context for the equation. This context is not only useful in interpreting the equation, but is also useful in augmenting additional knowledge to the scientific model extracted from code. As demonstrated in **locality search**, the code model can use this information to inquire and get additional context about variables that appear in code, with little or no information. 
 
 ### Generating Triples
 
