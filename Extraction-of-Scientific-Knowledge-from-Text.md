@@ -95,4 +95,4 @@ The blue square node represents the equation instance. It is connected to all it
 Multiple equations are visualized whenever present, like in the case of the Speed of Sound webpage. The visualization is able to quickly convey the **similarity between the equations** (i.e. the scientific model) in terms of shared arguments and return variables. Similarity can be observed not only at the string level (e.g. T, gamma) but also at the semantic level (Q124003). For example, while in this case, the shared argument T is linked to the same Wikidata entity for both equations, whenever the context would be different, two outgoing **`hasType`** edges would be present to indicate the difference at the semantic level.
 
 ### Next Steps
-Relationship extraction.
+Phase 2 would include both making the existing functionalities robust as well as introducing new ones. In terms of new functionalities, our focus would be learning to extract relations between different scientific concepts such as depends and causes. We would also focus on improving the performance of the sequence tagging model, alignment with Wikidata and a comprehensive implementation of locality search.
