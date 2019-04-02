@@ -11,7 +11,7 @@ The following scripted demonstrations are available and alternative inputs can b
 In addition to the exhaustive documentation contained in the [M3 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M3,-February-1,-2019), the following documentation is provided.
 1. [Overall architecture and components of the ANSWER Knowledge Extraction platform](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/ANSWER-System-Architecture).
 2. [Extraction of scientific knowledge from code](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Code).
-3. Text extraction documentation.
+3. [Text extraction documentation.](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Extraction-of-Scientific-Knowledge-from-Text)
 4. [K-CHAIN code documentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/kchain/doc/build/latex/K-CHAIN.pdf) (see [Demo](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Demonstration-of-K%E2%80%90CHAIN) for other details).
 5. [Ontological challenge: using knowledge graph patterns to capture constraints and assumptions about equations and data and to relate the two](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/Ontology/UsingGraphPatternToAugmentIntegrationOfModelsIntoSemanticFrameworkV2.pdf).
 
