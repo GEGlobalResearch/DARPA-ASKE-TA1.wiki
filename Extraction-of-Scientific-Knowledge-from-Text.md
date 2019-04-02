@@ -26,6 +26,20 @@ Consider the following sentence from the Speed of Sound webpage on NASA's hypers
 
 Scientific concepts extracted by the sequence tagging model - speed of sound and temperature are followed by tokens a^2 and T. These tokens appear in the equation that follows the sentence, thus allowing the rule to infer that a^2 is speed of sound and T is temperature. The mapping between variables and concepts provides the necessary context for the equation. This context is not only useful in interpreting the equation, but is also useful in augmenting additional knowledge to the scientific model extracted from code. As demonstrated in **locality search**, the code model can use this information to inquire and get additional context about variables that appear in code, with little or no information. 
 
+### Wikidata Alignment
+The text2triples module aligns the extracted scientific concepts with existing entities in Wikidata, thus providing additional context to the extracted knowledge. Wikidata currently consists of about [55,705,228 items](https://www.wikidata.org/wiki/Wikidata:Statistics). Since our current focus is in the scientific domain, we narrow our initial search space by considering only those entities (or items) that are a subclass of or instance of the Wikidata [Physical Quantity](https://www.wikidata.org/wiki/Q107715). The following SPARQL query was used to generate our search space.  
+
+***
+`select distinct ?x ?label where {  
+?subclass <http://www.wikidata.org/prop/direct/P279>* <http://www.wikidata.org/entity/Q107715> .   
+?x <http://www.wikidata.org/prop/direct/P31> ?subclass .  
+?x rdfs:label ?label .  
+FILTER (lang(?label) = 'en') .  
+}` 
+***
+
+We loaded Wikidata URIs (e.g. https://www.wikidata.org/entity/Q11423) along with their respective English labels (e.g. mass) for all entities under Physical Quantity in [Elasticsearch](https://www.elastic.co/).
+
 ### Generating Triples
 
 ### Next Steps
