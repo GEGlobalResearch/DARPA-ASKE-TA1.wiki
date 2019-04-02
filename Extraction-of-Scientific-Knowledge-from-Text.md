@@ -17,6 +17,9 @@ such as assigning a grammatical tag to each word (part of speech tagging), group
 phrases (chunking) and assigning an entity type to a group of words (named entity recognition). The details of the training and development of a custom sequence tagging model for concept and equation extraction can be found in section 3.4 of the [Milestone M3 report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/DARPA-ASKE-ANSWER-M3-Report.pdf).
 
 ### Extracting context associated with the equation
-The text2triples module 
+The text2triples module extracts the equation context in the form of equation arguments, return variable and mapping the arguments and variables to existing concepts in text and external sources such as Wikidata. The current implementation includes heuristic rules to associate equation arguments (_T_) and variables (_a^2_) with concepts (_temperature_, _speed of sound_). 
 
-What's missing: Relationship extraction.
+### Generating Triples
+
+### Next Steps
+Relationship extraction.
