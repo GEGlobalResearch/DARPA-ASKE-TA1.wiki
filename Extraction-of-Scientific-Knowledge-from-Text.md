@@ -53,7 +53,7 @@ The equationVariableContext under the text2triples service provides this functio
 
 ![Equation Variable Context Request](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/equationVariableContextRequest.PNG)
 
-The equationVariableContext service provides context in the form of all matching variables and whenever possible, their associated concepts with Wikidata alignment and the equations in which the variables appear.
+The equationVariableContext service provides context in the form of all matching variables and whenever possible, their associated concepts with Wikidata alignment and the equations in which the variables appear. The Mixed Initiative mode will allow the code model to work collaboratively with the human to select the right context.
 
 ![Equation Variable Context Response](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/equationVariableContextResponse.PNG)
 
