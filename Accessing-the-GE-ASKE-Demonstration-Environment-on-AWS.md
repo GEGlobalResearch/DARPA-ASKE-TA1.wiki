@@ -40,7 +40,7 @@ K-CHAIN Demonstrations are available at _Notebooks/Demo for KCHAIN Services.ipyn
 1. Install Elasticsearch and import the data in `DARPA-ASKE-TA1/ModelsFromText/wikidata-for-elasticsearch/all-terms-wikidata.json` into index called `wikidata`.
 1. Copy the resources folder from the AWS instance located at `/home/ubuntu/DARPA-ASKE/git/DARPA-ASKE-TA1/ModelsFromText/resources/`. The resources folder contains trained sequence tagging models which cannot be included in the git repo due size restrictions.
 1. Activate the conda environment. `source activate aske-ta1` on linux or `conda activate aske-ta1` on windows.
-1. To start the text2python service, navigate to `DARPA-ASKE-TA1/ModelsFromText/text-to-python-service/` and `run python app.py`.
-1. To start the text2triples service, navigate to `DARPA-ASKE-TA1/ModelsFromText/text-to-triples-services/` and `run python app.py`.
+1. To start the text2python service, navigate to `DARPA-ASKE-TA1/ModelsFromText/text-to-python-service/` and run `python app.py`.
+1. To start the text2triples service, navigate to `DARPA-ASKE-TA1/ModelsFromText/text-to-triples-services/` and run `python app.py`.
 
 
