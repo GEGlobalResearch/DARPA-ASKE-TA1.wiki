@@ -92,7 +92,7 @@ The blue square node represents the equation instance. It is connected to all it
 
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/EquationViz2.PNG)
 
-Multiple equations are visualized whenever present, like in the case of the Speed of Sound webpage. The visualization is able to quickly convey the **similarity between the equations** (i.e. the scientific model) in terms of shared arguments and return variables. 
+Multiple equations are visualized whenever present, like in the case of the Speed of Sound webpage. The visualization is able to quickly convey the **similarity between the equations** (i.e. the scientific model) in terms of shared arguments and return variables. Similarity can be observed not only at the string level (e.g. T, gamma) but also at the semantic level (Q124003). For example, while in this case, the shared argument T is linked to the same Wikidata entity for both equations, whenever the context would be different, two outgoing **`hasType`** edges would be present to indicate the difference at the semantic level.
 
 ### Next Steps
 Relationship extraction.
