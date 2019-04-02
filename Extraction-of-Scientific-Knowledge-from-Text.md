@@ -38,7 +38,7 @@ FILTER (lang(?label) = 'en') .
 }` 
 ***
 
-We loaded Wikidata URIs (e.g. https://www.wikidata.org/entity/Q11423) along with their respective English labels (e.g. mass) for all entities under Physical Quantity in [Elasticsearch](https://www.elastic.co/).
+We loaded Wikidata URIs (e.g. https://www.wikidata.org/entity/Q11423) along with their respective English labels (e.g. mass) for all entities under Physical Quantity in [Elasticsearch](https://www.elastic.co/). Elasticsearch is a fast text search engine built on top of Lucene and provides REST APIs to execute search queries. 
 
 ### Generating Triples
 
