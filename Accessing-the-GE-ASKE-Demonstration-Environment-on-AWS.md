@@ -33,7 +33,7 @@
 K-CHAIN Demonstrations are available at _Notebooks/Demo for KCHAIN Services.ipynb_.
 
 **Instructions for setting up Text Extraction services and demo locally:**
-1. Install Anaconda.
+1. Install [Anaconda](https://www.anaconda.com/).
 1. Create a new conda environment `conda env create -f path/to/environment.yml`
 1. The environment file is located under `DARPA-ASKE-TA1/ModelsFromText/conda-env/aske-ta1-text-env.yml`.
 1. Install [Virtuoso](http://vos.openlinksw.com/owiki/wiki/VOS) and import Speed of Sound triples located at `DARPA-ASKE-TA1/ModelsFromText/models-from-text-sadl-model/triples/triples_speed_of_sound.nt` in this named graph `http://kdl.ge.com/darpa/aske/speedofsound`.
