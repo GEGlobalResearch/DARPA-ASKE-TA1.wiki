@@ -11,7 +11,9 @@ In Phase 1 of the program, as part of the ANSWER system, we have developed a gen
 
 
 ### Extraction of scientific concepts and equations from text
-Hello another world.
-
+The text2triples module treats the problem of identifying scientific concepts and equations in text 
+as a sequence tagging task. Sequence tagging, in natural language processing (NLP), involves tasks 
+such as assigning a grammatical tag to each word (part of speech tagging), grouping words into 
+phrases (chunking) and assigning an entity type to a group of words (named entity recognition). The details of the training and development of a custom sequence tagging model for concept and equation extraction can be found in section 3.4 of the [M3 Milestone report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/DARPA-ASKE-ANSWER-M3-Report.pdf).
 
 What's missing: Relationship extraction.
