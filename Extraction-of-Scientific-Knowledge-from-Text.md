@@ -88,8 +88,11 @@ The text extraction demo webpage generates a simplified visualization from the t
 
 The blue square node represents the equation instance. It is connected to all its arguments via the **`hasArgument`** edge. The return variable (_a^2_) is connected to the equation via the **`hasReturnVar`** edge, whereas the **`expression`** edge provides the actual expression. Wherever possible, the arguments and variables are linked to their Wikidata entities via the **`hasType`** edge. (_Qxxxxx represents the id for a Wikidata entity and can be used to lookup the entity on Wikidata_).
 
+### Model Comparisons
+
 ![](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/EquationViz2.PNG)
 
+Multiple equations are visualized whenever present, like in the case of the Speed of Sound webpage. The visualization is able to quickly convey the **similarity between the equations** (i.e. the scientific model) in terms of shared arguments and return variables. 
 
 ### Next Steps
 Relationship extraction.
