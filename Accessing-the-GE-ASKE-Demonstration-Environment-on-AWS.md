@@ -1,4 +1,5 @@
 # Accessing ANSWER via AWS
+**Note: Access to the AWS machine is only available to DARPA and their affiliated evaluators and only during Phase 1 evaluation.**
 1. Download and install the X2Go client for your target machine from [https://wiki.x2go.org/doku.php](https://wiki.x2go.org/doku.php)
 2. Create a new session with host **50.17.172.89**, Login **darpauser**, and Session type set to **XFCE**
 3. In the resulting session box click the name or “New session” if you kept the default session name.
