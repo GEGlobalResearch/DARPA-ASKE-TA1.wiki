@@ -16,5 +16,5 @@ Welcome to the DARPA ASKE TA1 ANSWER repository of the GE Global Research team! 
 
 # Phase 2 (May 2019 through April 2020)
 ## Reports
-  - Kick-off HW 1: Use cases for ASKE
-  - Kick-off HW 2: Description of TA1 ANSWER in terms of revised ASKE program sketch slide
+  - [Kick-off HW 1: Use cases for ASKE](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/GE-TA1-ASKE%20Use%20Case_NDJ-Public.pptx)
+  - [Kick-off HW 2: Description of TA1 ANSWER in terms of revised ASKE program sketch slide](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/GE-TA1-ASKE-Phase2-InitialAnswerDescription.pptx)
