@@ -20,3 +20,5 @@ Welcome to the DARPA ASKE TA1 ANSWER repository of the GE Global Research team! 
   - [Kick-off HW 2: Description of TA1 ANSWER in terms of revised ASKE program sketch slide](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/GE-TA1-ASKE-Phase2-InitialAnswerDescription.pdf)
   - [M7 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/M7%20Report.pdf)
   - [M9 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/M9_ANSWER_Report.pdf)
+## Presentations
+  - [August 5, 2019 PI Teleconference, GE Presentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/ANSWER-ASKE-TA1-08052019.pptx)
