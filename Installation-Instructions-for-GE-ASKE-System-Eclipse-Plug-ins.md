@@ -4,7 +4,7 @@ The UI, Backend, and Knowledge Graph Components of the GE ASKE System exist as E
 * K-CHAIN:
 * DBN: 
 
-The Eclipse plug-ins require that the SADL IDE be first installed in Eclipse.Instructions for installing SADL may be found at [https://github.com/crapo/sadlos2/wiki/Installation-Instructions-for-SADL-IDE,-Version-3.3](https://github.com/crapo/sadlos2/wiki/Installation-Instructions-for-SADL-IDE,-Version-3.3).
+The Eclipse plug-ins require that the SADL IDE should be first installed in Eclipse.Instructions for installing SADL may be found at [https://github.com/crapo/sadlos2/wiki/Installation-Instructions-for-SADL-IDE,-Version-3.3](https://github.com/crapo/sadlos2/wiki/Installation-Instructions-for-SADL-IDE,-Version-3.3). The latest release of SADL that is BEFORE the release data of the GE ASKE System to be installed in the next step should be selected.
 
 Once SADL is installed, the GE ASKE System plug-ins may be installed by:
 1. Download the latest update ZIP file from [https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/releases](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/releases) and place in a convenient location, e.g., ".../temp/".
