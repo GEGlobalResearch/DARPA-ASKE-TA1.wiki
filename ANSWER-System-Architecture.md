@@ -6,6 +6,8 @@ This figure shows the elements of the ANSWER Knowledge Extraction system. The Ph
 The architecture is simplified by the use of REST services for text extraction, conversion of text equations to Python, conversion of Java to Python, and for building and evaluation K-CHAIN computational graphs. Those interactions on the far right of the diagram using Java API interfaces are so constrained by legacy implementations and could be upgraded to a more service-oriented architecture in Phase 2.
 
 By the end of Phase 2, the implemented architecture had evolved to that shown in this figure.
+
+>          GE ASKE System Final Architecture
 ![GE ASKE System Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/ArchitectureM18.png)
 
 There are additional visualiation capabilties in the UI to support insights and additional REST services on the backend to render those visualizations and to better orchestrate on-demand composed models.
