@@ -7,15 +7,17 @@ Code may be found in the following locations.
 4. The source code for the Java2Python service comes from the github.com project [java2python](https://github.com/natural/java2python).  
 
 # Models
-Ontologies developed and/or used in ANSWER are found in [Ontology](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/Ontology). These models are best seen in the SADL IDE on the AWS demonstation environment. They include:
-1. The M5 domain models in folder M5 including 
+Ontologies developed and/or used in ANSWER are found in [Ontology](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/Ontology). These models are best seen in the SADL IDE or the GE ASKE System. They include:
+1. The M5 domain models in folder [M5](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/Ontology/M5) including 
   - M5/ScientificConcepts2.sadl
   - M5/SpeedOfSound.sadl
 2. The code extraction meta-model in M5/ExtractredModels/CodeExtractionModel.sadl
-3. The sadl implicit model that is included implicitly in all .sadl files, M5/ImplicitModel/SadlImplicitModel.sadl
+3. The SADL implicit model that is included implicitly in all .sadl files, M5/ImplicitModel/SadlImplicitModel.sadl
+4. The Wind Turbine Design domain model in folder [WindTurbineSim](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/Ontology/WindTurbineSim).
 
 # Data
-Java source code and text documents taken from the NASA Hypersonics Web site can be found in [JavaCodeAndTextFiles](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/JavaCodeAndTextFiles).
+1. Java source code and text documents taken from the NASA Hypersonics Web site can be found in [JavaCodeAndTextFiles](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/JavaCodeAndTextFiles).
+2. Java source code for Wind Turbine Design, the generalization use case, can be found in the github.com project [Wind-Turbin-Sim](https://github.com/Cvarier/Wind-Turbine-Sim). The slightly modified code used for the code extraction may be found in folder [WindTurbineSim/ExtractedModels/Sources](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/tree/master/Ontology/WindTurbineSim/ExtractedModels/Sources).
 
 # Documentation
 The point of entry into the ANSWER documentation is the repository [Wiki](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki). Links from this Wiki provide easy access to other documentation that is contained in Wiki pages, PDF files, and images stored in the repository.
