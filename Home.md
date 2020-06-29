@@ -28,6 +28,6 @@ Welcome to the DARPA ASKE TA1 ANSWER repository of the GE Global Research team! 
       - [Part 2](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/raw/master/StatusReports/Phase2/M11/GE-ASKE-TA1October2019-Demo-Part2.mp4)
   - [M13 Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/M13/GE_ASKE_M13_Report.pdf)
   - [M15 Demo and Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/M15/GE_ASKE_M15_Report.pdf)
-  - M18 Final Report
+  - [M18 Final Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/GE_ASKE_Final_Report.pdf)
 ## Presentations
   - [August 5, 2019 PI Teleconference, GE Presentation](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/ANSWER-ASKE-TA1-08052019.pptx)
