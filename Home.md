@@ -9,7 +9,7 @@ Welcome to the DARPA ASKE TA1 ANSWER repository of the GE Global Research team! 
   - [Milestone M3, February 1, 2019](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase1/DARPA-ASKE-ANSWER-M3-Report.pdf)
   - [Milestone M5, April 1, 2019 (including demonstrations)](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Milestone-M5,-April-1,-2019)
 ## Documentation
-  - [ANSWER System Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/ANSWER-System-Architecture)
+  - [GE ASKE System Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/ANSWER-System-Architecture)
   - [A Guide to the Contents of this Repository](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/A-Guide-to-the-Contents-of-this-Repository)
   - [Semantic Models and Modeling Concepts](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Semantic-Models-and-Modeling-Concepts)
   - [Creating an Eclipse Dialog IDE Development Environment](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/wiki/Creating-an-Eclipse-Development-Environment-for-Dialog)
