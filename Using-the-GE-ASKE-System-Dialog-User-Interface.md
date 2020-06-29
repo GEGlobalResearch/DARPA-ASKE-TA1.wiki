@@ -22,5 +22,6 @@ A Dialog file must exist in a project, so the first step is to create, if one do
 1. Begin a new statement with "import ".
 2. Add a quoted URI which identifies a domain model (SADL or OWL file, see [SADL documentation](http://sadl.sourceforge.net/sadlQR.html#Import)).
 
-Start the conversation! (See [Dialog grammar[(https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/DialogGrammar.rtf), [SADL grammar](http://sadl.sourceforge.net/sadl3/SadlGrammar.rtf).)
+# Start the conversation! 
+See examples in reports, see [Dialog grammar[(https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/DialogGrammar.rtf), [SADL grammar](http://sadl.sourceforge.net/sadl3/SadlGrammar.rtf).
 
