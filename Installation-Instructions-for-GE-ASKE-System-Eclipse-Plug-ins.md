@@ -1,5 +1,5 @@
 The UI, Backend, and Knowledge Graph Components of the GE ASKE System exist as Eclipse plug-ins. However, for the System to be fully functional a number of REST services must be running at accessible URLs. Instructions on standing up each of these services may be found at the following locations.
-* TextToTriples:
+* Knowledge Extraction from Text Pipeline services: Instruction for starting the services under knowledge extraction from text can be found in this [file](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/ModelsFromText/README.md)
 * JavaToPython:
 * K-CHAIN:
 * DBN: 
