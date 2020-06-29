@@ -9,3 +9,5 @@ By the end of Phase 2, the implemented architecture had evolved to that shown in
 ![GE ASKE System Architecture](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/SupportingFiles/ArchitectureM18.png)
 
 There are additional visualiation capabilties in the UI to support insights and additional REST services on the backend to render those visualizations and to better orchestrate on-demand composed models.
+
+Please see the [GE ASKE Final Report](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/StatusReports/Phase2/GE_ASKE_Final_Report.pdf) for more details.
