@@ -6,7 +6,7 @@ A Dialog file must exist in a project, so the first step is to create, if one do
 2. General -> Project, Next
 3. Enter project name (no spaces or other characters that would require URL encoding please), Finish.
 
-# Create a new Dialog file
+# Create a new Project (if needed)
 1. File -> New -> Other...
 2. General -> File, Next
 3. Enter a file name ending in ".dialog" ((no spaces or other characters that would require URL encoding please), Finish.
