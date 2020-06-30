@@ -3,7 +3,8 @@ The UI, Backend, and Knowledge Graph Components of the GE ASKE System exist as E
 * JavaToPython:
 * Model Execution Request Service: there is a version of this service for K-CHAIN and a version for DBN. The instructions for the K-CHAIN version are available at https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Model-Execution-Request-Service-for-K-CHAIN .
 The instructions for installing the DBN version are included in the instructions for installing DBN linked below.
-* K-CHAIN:
+* K-CHAIN: Instructions for setting up K-CHAIN service is https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/kchain/setupInstructions.md
+* InVizIn: Instructions for setting up InVizIn service is https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/Invizin/setupInstructions.md
 * DBN: Instructions for installing DBN (and the corresponding Execution Request Service) are available at https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Model-Execution-Request-Service-for-DBN .
 
 The Eclipse plug-ins require that the SADL IDE should be first installed in Eclipse.Instructions for installing SADL may be found at [https://github.com/crapo/sadlos2/wiki/Installation-Instructions-for-SADL-IDE,-Version-3.3](https://github.com/crapo/sadlos2/wiki/Installation-Instructions-for-SADL-IDE,-Version-3.3). The latest release of SADL that is BEFORE the release data of the GE ASKE System to be installed in the next step should be selected.
