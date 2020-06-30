@@ -1,6 +1,6 @@
 The UI, Backend, and Knowledge Graph Components of the GE ASKE System exist as Eclipse plug-ins. However, for the System to be fully functional a number of REST services must be running at accessible URLs. Instructions on standing up each of these services may be found at the following locations.
 * Knowledge Extraction from Text Pipeline services: Instruction for starting the services under knowledge extraction from text can be found in this [file](https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/ModelsFromText/README.md)
-* JavaToPython:
+* JavaToPython: Installation and startup instructions for the Java to Python translation service are included in this file: https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/java2python/README.md
 * Model Execution Request Service: there is a version of this service for K-CHAIN and a version for DBN. The instructions for the K-CHAIN version are available at https://github.com/GEGlobalResearch/DARPA-ASKE-TA2/wiki/Model-Execution-Request-Service-for-K-CHAIN .
 The instructions for installing the DBN version are included in the instructions for installing DBN linked below.
 * K-CHAIN: Instructions for setting up K-CHAIN service is https://github.com/GEGlobalResearch/DARPA-ASKE-TA1/blob/master/kchain/setupInstructions.md
